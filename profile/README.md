@@ -61,7 +61,7 @@ Everything else.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**claudemon**](https://github.com/freeknet/claudemon)<br><sub><a href="https://github.com/freeknet/claudemon/releases/tag/v0.2.0">v0.2.0</a></sub> | Terminal monitor for which Claude Code sessions are burning tokens. | Rust<br><sub>MIT</sub> |
+| [**claudemon**](https://github.com/freeknet/claudemon)<br><sub><a href="https://github.com/freeknet/claudemon/releases/tag/v0.3.0">v0.3.0</a></sub> | Terminal monitor for which Claude Code sessions are burning tokens. | Rust<br><sub>MIT</sub> |
 <!-- GEN:projects:END -->
 
 More tools are on the way. Watch this org to see them when they land.
