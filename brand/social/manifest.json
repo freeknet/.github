@@ -27,20 +27,16 @@
     "color": "#FF8AC8",
     "desc": "Statically exported Next.js 16 site template: contrast-checked light and dark palette, markdown content and build-time social cards."
   },
-  "agentic-inbox": {
-    "color": "#FF8AC8",
-    "desc": "Single-user webmail on Cloudflare Workers: Resend delivery, Durable Object storage, an AI drafting agent, an MCP server and an installable PWA."
-  },
   "aivideoeditor": {
     "color": "#FF8AC8",
     "desc": "AI video editor: index footage, plan beat-synced edits, render and export timelines"
   },
-  "agentic-drive": {
-    "color": "#B8F84A",
-    "desc": "Personal cloud drive on Cloudflare Workers and R2: folders, resumable uploads, share links, Mail integration and an installable PWA."
-  },
   "claudemon": {
     "color": "#B8F84A",
     "desc": "Terminal monitor for which Claude Code sessions are burning tokens"
+  },
+  "agentic-workspace": {
+    "color": "#FF8AC8",
+    "desc": "Mail, Drive and an admin console for one domain on Cloudflare Workers, behind Cloudflare Access"
   }
 }
