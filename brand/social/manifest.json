@@ -38,5 +38,9 @@
   "agentic-workspace": {
     "color": "#FF8AC8",
     "desc": "Mail, Drive and an admin console for one domain on Cloudflare Workers, behind Cloudflare Access"
+  },
+  "visual_orchestrator": {
+    "color": "#B8F84A",
+    "desc": ""
   }
 }
