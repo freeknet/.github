@@ -67,7 +67,7 @@ Upstream projects we build on, and how far our branch has moved from theirs.
 | Fork | Upstream | What it is | Our changes |
 | --- | --- | --- | --- |
 | [**egui-material3**](https://github.com/freeknet/egui-material3)<br><sub>Rust</sub> | [nikescar/egui-material3](https://github.com/nikescar/egui-material3)<br><sub>★ 36</sub> | material3 theme for egui eframe. | [358 commits ahead](https://github.com/freeknet/egui-material3/compare/nikescar:main...freeknet:freeknet) |
-| [**RapidRAW**](https://github.com/freeknet/RapidRAW)<br><sub>Rust</sub> | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW)<br><sub>★ 11.6k</sub> | A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. | Tracking upstream |
+| [**RapidRAW**](https://github.com/freeknet/RapidRAW)<br><sub>Rust</sub> | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW)<br><sub>★ 11.7k</sub> | A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. | Tracking upstream |
 <!-- GEN:forks:END -->
 
 ## What we care about
