@@ -42,5 +42,9 @@
   "visual_orchestrator": {
     "color": "#B8F84A",
     "desc": ""
+  },
+  "pcars2-drift-mod": {
+    "color": "#FF8AC8",
+    "desc": ""
   }
 }
